@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Angelo M. Orina">
+  <title>Angelo M. Orina | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">AMO<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Angelo M. Orina</span></h1>
+        <p class="hero-text">
+          A passionate creator and aspiring professional who enjoys building ideas,
+          learning new technologies, and turning concepts into meaningful projects.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects">View My Work</a>
+          <a class="btn btn-outline" href="#contact">Let's Connect</a>
+        </div>
+      </div>
+
+      <!-- IMAGE PLACEHOLDER: Replace this div with your photo if desired. -->
+      <div class="profile-placeholder" role="img" aria-label="Profile image placeholder">
+        <div class="placeholder-icon">AMO</div>
+        <p>YOUR PHOTO</p>
+        <small>Replace this placeholder with your profile image.</small>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="section-label">ABOUT ME</p>
+          <h2>Turning curiosity into <span>real-world projects.</span></h2>
+        </div>
+        <div class="section-copy">
+          <p>
+            Hello! I'm Angelo M. Orina. This portfolio is a space where I can
+            showcase my background, skills, projects, and the things I'm currently
+            learning and creating.
+          </p>
+          <p>
+            I value continuous learning, practical problem-solving, creativity,
+            and clean design. Feel free to explore my work and get in touch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="skills">
+      <div class="container">
+        <p class="section-label">WHAT I DO</p>
+        <h2>Skills & <span>interests</span></h2>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-number">01</div>
+            <h3>Web Development</h3>
+            <p>Responsive, accessible, and modern websites using HTML, CSS, and JavaScript.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-number">02</div>
+            <h3>Problem Solving</h3>
+            <p>Breaking complex ideas into practical steps and developing useful solutions.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-number">03</div>
+            <h3>Design & Creativity</h3>
+            <p>Creating simple, clean interfaces with a focus on clarity and user experience.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-number">04</div>
+            <h3>Continuous Learning</h3>
+            <p>Exploring new tools, technologies, and concepts to improve my technical skills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-label">MY WORK</p>
+        <h2>Featured <span>projects</span></h2>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">PROJECT 01</div>
+            <div class="project-content">
+              <span class="tag">WEB DEVELOPMENT</span>
+              <h3>Personal Portfolio</h3>
+              <p>A responsive one-page portfolio designed to present my skills, projects, and personal profile.</p>
+              <a href="#contact">View Project →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">PROJECT 02</div>
+            <div class="project-content">
+              <span class="tag">YOUR CATEGORY</span>
+              <h3>Project Title</h3>
+              <p>Replace this project description with details about one of your academic, personal, or professional projects.</p>
+              <a href="#contact">View Project →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">PROJECT 03</div>
+            <div class="project-content">
+              <span class="tag">YOUR CATEGORY</span>
+              <h3>Another Project</h3>
+              <p>Add another project here to highlight your experience, achievements, or creative work.</p>
+              <a href="#contact">View Project →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="section-label">GET IN TOUCH</p>
+          <h2>Let's build something <span>great.</span></h2>
+          <p class="contact-text">
+            Have a project, opportunity, or idea you'd like to discuss?
+            Send me a message.
+          </p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Angelo M. Orina. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
